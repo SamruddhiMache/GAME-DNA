@@ -1,17 +1,16 @@
-import json
+﻿import json
 import streamlit as st
 from dotenv import load_dotenv
 
 from engine.profile import build_player_profile
 from engine.llm import generate_concepts
-from evaluation.metrics import score_concept
 
 load_dotenv()
 
-st.set_page_config(page_title="Game DNA", page_icon="🧬", layout="wide")
+st.set_page_config(page_title="Game DNA", page_icon="🎮", layout="wide")
 
-st.title("🧬 Game DNA")
-st.caption("Discover what makes a game feel right for you — then generate concepts around it.")
+st.title("Game DNA")
+st.caption("Discover what makes a game feel right for you - then generate concepts around it.")
 
 with st.sidebar:
     st.header("Player DNA")
@@ -28,7 +27,7 @@ with st.sidebar:
     pace = st.radio("Preferred pace", ["Slow and thoughtful", "Balanced", "Fast-paced"], index=1)
     challenge = st.radio("How challenging should it be?", ["Easy", "Moderate", "Difficult"], index=1)
     social = st.radio("How would you prefer to play?", ["Solo", "Co-operative", "Competitive", "No preference"])
-    session = st.select_slider("Typical time available", options=["5–10 min", "10–20 min", "20–40 min", "40+ min"])
+    session = st.select_slider("Typical time available", options=["5-10 min", "10-20 min", "20-40 min", "40+ min"])
     dislikes = st.text_area("What usually makes you lose interest in a game?",
                             placeholder="For example: repetitive missions, too much dialogue...")
     extra = st.text_input("Anything else you enjoy? (optional)",
@@ -117,3 +116,4 @@ st.write(
     "`evaluation/metrics.py` and collect real user ratings. Do not treat generated examples "
     "as measured results."
 )
+

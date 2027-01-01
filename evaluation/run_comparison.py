@@ -12,7 +12,7 @@ SAMPLE_PROFILE = {
     "pace": "Slow and thoughtful",
     "challenge": "Moderate",
     "social_preference": "Solo",
-    "session_length": "10–20 min",
+    "session_length": "10-20 min",
     "dislikes": "Repetitive missions and long unskippable dialogue",
     "additional_interests": "Abandoned places and unusual clues"
 }
